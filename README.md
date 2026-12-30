@@ -1,5 +1,9 @@
 # HEIC to JPEG file sizes across 100 photographs
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gallout/heic-jpeg-benchmark/blob/main/analysis.ipynb)
+
+[GitHub](https://github.com/gallout/heic-jpeg-benchmark) · [Hugging Face](https://huggingface.co/datasets/bunnyresearch/heic-vs-jpeg-100-photos) · [Kaggle dataset](https://www.kaggle.com/datasets/bunnyresearch/heic-vs-jpeg-file-sizes-across-100-photos) · Run all cells without uploading files.
+
 Bunny Cleaner · 30 December 2026 · Dataset v1.0
 
 How reliable is the input size when an upload form only accepts JPEG? This paired benchmark measures file sizes at two JPEG settings in the [Bunny Cleaner browser converter](https://bunnycleaner.com/heic-to-jpg/). The [interactive report at Bunny Cleaner](https://bunnycleaner.com/heic-vs-jpg/) includes the full table and source links. The author develops the converter.
